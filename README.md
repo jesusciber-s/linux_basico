@@ -8,3 +8,5 @@
 
 
 3.repaso de linux
+
+4.ampliación(rocky linux)
