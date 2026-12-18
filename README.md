@@ -5,3 +5,6 @@
 
 
 2.resumen de comandos basicos de linux
+
+
+3.repaso de linux
